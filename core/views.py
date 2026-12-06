@@ -22,8 +22,16 @@ from .forms import (
 )
 from .models import Book, BorrowRecord, BorrowRequest
 
-KEY_FILE = settings.BASE_DIR / "study_pulse.key"
-DATA_FILE = settings.BASE_DIR / "encrypted_study_note.json"
+import os
+from pathlib import Path
+
+_RUNTIME_DIR = (
+    Path("/tmp")
+    if os.environ.get("VERCEL") or str(settings.BASE_DIR).startswith("/var/task")
+    else Path(settings.BASE_DIR)
+)
+KEY_FILE = _RUNTIME_DIR / "study_pulse.key"
+DATA_FILE = _RUNTIME_DIR / "encrypted_study_note.json"
 BORROW_PERIOD_DAYS = 14
 
 
