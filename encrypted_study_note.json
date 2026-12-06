@@ -1,0 +1,5 @@
+{
+  "algorithm": "AES-256-GCM",
+  "nonce": "84742f5d09b116bb5089de2b",
+  "ciphertext": "69f2d0e42ac6746f6d289319b8866409195f6b68f4eb444b81480a702a427b0eb5f7"
+}
