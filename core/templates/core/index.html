@@ -689,7 +689,7 @@
                 <button class="nav-pill-red {% if active_view == 'home-view' %}active{% endif %}" onclick="showTab('home-view', this)"><i class="bi bi-house-door-fill"></i> Home Dashboard</button>
                 <button class="nav-pill-red {% if active_view == 'notes-view' %}active{% endif %}" onclick="showTab('notes-view', this)"><i class="bi bi-lock-fill"></i> Secure Notes</button>
                 <button class="nav-pill-red {% if active_view == 'tamper-view' %}active{% endif %}" onclick="showTab('tamper-view', this)"><i class="bi bi-pencil-fill"></i> Tamper Demo</button>
-                <button class="nav-pill-red {% if active_view == 'borrowing-view' %}active{% endif %}" onclick="showTab('borrowing-view', this)"><i class="bi bi-journal-bookmark-fill"></i> Borrowing</button>
+                <button class="nav-pill-red {% if active_view == 'borrowing-view' %}active{% endif %}" onclick="showTab('borrowing-view', this)"><i class="bi bi-journal-bookmark-fill"></i> Save Note</button>
                 <button class="nav-pill-red" onclick="showTab('json-view', this)"><i class="bi bi-file-earmark-text-fill"></i> JSON Data</button>
                 {% if user.is_authenticated %}
                 <form class="auth-nav-form" method="post" action="{% url 'logout' %}">
